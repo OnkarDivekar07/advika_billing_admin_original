@@ -8,6 +8,10 @@
 import API from "./client";
 
 // ─── Auth / User ─────────────────────────────────────────────────────────────
+// Password login (used by the Login page). Backend: POST /user/login
+export const loginWithPassword = (email, password) =>
+  API.post("/user/login", { email, password });
+
 export const sendOTP = (email) =>
   API.post("/user/send-otp", { email });
 
